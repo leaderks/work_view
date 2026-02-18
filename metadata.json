@@ -1,0 +1,7 @@
+{
+  "name": "Intia Assurance Management",
+  "description": "A comprehensive management platform for Intia Assurance to handle clients and insurance policies across its general management and two branches.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
